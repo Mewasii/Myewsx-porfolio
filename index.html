@@ -1,69 +1,1673 @@
 <!DOCTYPE html>
-   <html lang="en">
-   <head>
-      <meta charset="UTF-8">
-      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+<html lang="en">
 
-      <!--=============== FAVICON ===============-->
-      <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-      <!--=============== REMIXICONS ===============-->
-      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/3.4.0/remixicon.css" crossorigin="">
+   <!--=============== FAVICON ===============-->
+   <link rel="shortcut icon" href="assets/img/favicon.png" type="image/x-icon">
 
-      <!--=============== CSS ===============-->
-      <link rel="stylesheet" href="assets/css/styles.css">
+   <!--=============== REMIXICONS ===============-->
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/remixicon/3.4.0/remixicon.css" crossorigin="">
 
-      <title>Responsive portfolio website Rian - Bedimcode</title>
-   </head>
-   <body>
-      <!--==================== HEADER ====================-->
-      <header class="header" id="header">
-         
-      </header>
+   <!--=============== CSS ===============-->
+   <link rel="stylesheet" href="assets/css/styles.css">
 
-      <!--==================== MAIN ====================-->
-      <main class="main">
-         <!--==================== HOME ====================-->
-         <section class="home section" id="home">
-            
-         </section>
+   <title>Responsive portfolio website Rian - Bedimcode</title>
+</head>
 
-         <!--==================== ABOUT ====================-->
-         <section class="about section" id="about">
-            
-         </section>
+<body>
+   <!--==================== HEADER ====================-->
+   <header class="header" id="header">
+      <nav class="nav container">
+         <a href="#" class="nav__logo">
+            <span class="nav__logo-circle">L</span>
+            <span class="nav__logo-name">Lương Tất Thuận</span>
+         </a>
 
-         <!--==================== SERVICES ====================-->
-         <section class="services section">
-            
-         </section>
+         <div class="nav__menu" id="nav-menu">
+            <ul class="nav__list">
+               <li class="nav__item">
+                  <a href="#about" class="nav__link">About Me</a>
+               </li>
 
-         <!--==================== PROJECTS ====================-->
-         <section class="projects section" id="projects">
-            
-         </section>
+               <li class="nav__item">
+                  <a href="#game" class="nav__link">Game</a>
+               </li>
 
-         <!--==================== CONTACT ====================-->
-         <section class="contact section" id="contact">
-            
-         </section>
-      </main>
+               <li class="nav__item">
+                  <a href="#project" class="nav__link">Other Projects</a>
+               </li>
 
-      <!--==================== FOOTER ====================-->
-      <footer class="footer">
-         
-      </footer>
+               <li class="nav__item">
+                  <a href="#resume" class="nav__link">Resume</a>
+               </li>
+               <li class="nav__item">
+                  <a href="#contact" class="nav__link">Contact</a>
+               </li>
+            </ul>
 
-      <!--========== SCROLL UP ==========-->
-      
 
-      <!--=============== SCROLLREVEAL ===============-->
-      <script src=""></script>
-      
-      <!--=============== EMAIL JS ===============-->
-      
 
-      <!--=============== MAIN JS ===============-->
-      <script src="assets/js/main.js"></script>
-   </body>
+            <!-- Close button -->
+            <div class="nav__close" id="nav-close">
+               <i class="ri-close-line"></i>
+            </div>
+         </div>
+
+         <div class="nav__buttons">
+            <!-- Toggle button -->
+            <div class="nav__toggle" id="nav-toggle">
+               <i class="ri-menu-4-line"></i>
+            </div>
+         </div>
+      </nav>
+   </header>
+
+   <!--==================== MAIN ====================-->
+   <main class="main">
+      <!--==================== HOME ====================-->
+      <section class="about section" id="about">
+         <div class="about__background">
+            <img src="assets/img/green_wheat_fields_auvers_2013.122.1.jpg" alt="Background" class="about__bg-image">
+            <div class="about__bg-overlay"></div>
+         </div>
+
+         <div class="about__container container grid">
+            <!-- Nội dung -->
+            <div class="about__content">
+               <h2 class="section__title-1">
+                  <span>Myewasii</span>
+               </h2>
+
+               <p class="about__description">
+                  As a final-year <strong>Information Security</strong> student at HCMUTE with a diverse foundation in
+                  IT and data, my passion is growing as a <strong>game developer</strong>, serving the satisfaction of
+                  gameplay and telling the fantasy story behind. I find deep fulfillment in building and solving game
+                  mechanics, bringing ideas to life through interactive worlds.
+               </p>
+
+               <ul class="about__list">
+                  <li class="about__item">
+                     <b>My Skills Are:</b> Game Development, Programming, Problem Solving, Storytelling
+                  </li>
+               </ul>
+
+               <div class="about__buttons">
+                  <a href="#contact" class="button">
+                     <i class="ri-send-plane-line"></i> Contact Me
+                  </a>
+
+                  <a href="https://github.com/Mewasii" target="_blank" class="button__ghost">
+                     <i class="ri-github-line"></i>
+                  </a>
+               </div>
+            </div>
+
+            <!-- Hình ảnh profile -->
+            <div class="about__data">
+               <div class="about__info">
+                  <div class="about__box">
+                     <img src="assets/img/myewsx.jpg" alt="About image" class="about__img">
+                  </div>
+               </div>
+            </div>
+         </div>
+      </section>
+
+      <!--==================== GAME ====================-->
+      <section class="game section" id="game">
+         <div class="game__container container">
+            <h2 class="section__title-1">
+               My <span>game.</span>
+            </h2>
+
+            <div class="game__content">
+               <!-- game: Orange Cat Shooter -->
+               <article class="game__card">
+                  <div class="game__image">
+                     <img src="assets/img/wallpaper.png" alt="Orange Cat Shooter" class="game__img">
+                     <div class="game__overlay">
+                        <h3 class="game__title">Orange Cat Shooter</h3>
+                        <p class="game__subtitle">2D Topdown Shooter Game</p>
+                     </div>
+                  </div>
+
+                  <div class="game__data">
+                     <div class="game__description">
+                        <p>A charismatic 2D top-down shooter featuring an orange cat protagonist with smooth animations,
+                           cannon combat mechanics, and enemy AI systems.</p>
+
+                        <div class="project__highlights">
+                           <div class="highlight__item">
+                              <h4>🎮 Character System</h4>
+                              <p>Fluid idle, walk, run, and dash animations with state-based animation controller</p>
+                              <div class="highlight__gifs">
+                                 <img
+                                    src="https://github.com/user-attachments/assets/00ff7673-571a-43d0-a4b9-a4687315ba8c"
+                                    alt="Idle">
+                                 <img
+                                    src="https://github.com/user-attachments/assets/ccf957af-05fd-4f3e-b2ea-cbbd847f89c7"
+                                    alt="Walk">
+                                 <img
+                                    src="https://github.com/user-attachments/assets/1bda7eb1-51c2-43e4-8298-34e3c2dc3a3a"
+                                    alt="Run">
+                              </div>
+                           </div>
+
+                           <div class="highlight__item">
+                              <h4>🔫 Combat Mechanics</h4>
+                              <p>Mouse-aimed cannon system with projectile physics, cooldown management, and sprite
+                                 flipping</p>
+                              <div class="highlight__gifs">
+                                 <img
+                                    src="https://github.com/user-attachments/assets/b1941d4e-0bbf-4c03-8543-15e90c0a1e63"
+                                    alt="Aiming">
+                                 <img
+                                    src="https://github.com/user-attachments/assets/b3bc9db7-5eb5-48d3-960d-e543c1016d54"
+                                    alt="Shooting">
+                              </div>
+                           </div>
+
+                           <div class="highlight__item">
+                              <h4>👾 Enemy AI</h4>
+                              <p>Autonomous dark enemies with independent movement systems and animation states</p>
+                           </div>
+                        </div>
+
+                        <div class="game__tech">
+                           <span class="tech__pill">Unity</span>
+                           <span class="tech__pill">C#</span>
+                           <span class="tech__pill">2D Animation</span>
+                           <span class="tech__pill">Physics</span>
+                           <span class="tech__pill">AI</span>
+                        </div>
+                     </div>
+                     <div class="project__buttons">
+                        <a href="https://github.com/Mewasii/2D-Topdown-Animation-Physics-" target="_blank"
+                           class="button button__small">
+                           <i class="ri-github-line"></i> View Code
+                        </a>
+                        
+                           <!-- Thêm nút docs vào đây -->
+                           <button class="button button__small button__ghost" id="docs-btn">
+                              <i class="ri-file-text-line"></i> Docs
+                           </button>
+                        </div>
+                     </div>
+                  </div>
+               </article>
+            </div>
+         </div>
+      </section>
+
+      <!--==================== ART SHOWROOM ====================-->
+      <section class="art-showroom section" id="art-showroom">
+         <h2 class="section__title-1">
+            Game <span>Arts.</span>
+         </h2>
+         <p class="art-showroom__description">
+            This is where I show you my arts, it's amateur but I enjoy drawing stuff so, here it is. <br>
+            <strong>Warning: Aseprite not sponsor these arts!</strong>
+         </p>
+
+         <div class="art-gallery container">
+            <article class="art-gallery__item">
+               <h3>The Catbish</h3>
+               <img src="https://github.com/user-attachments/assets/ba2b2d2d-a6ff-4828-94e3-2f8c3687b29f"
+                  alt="The Catbish">
+            </article>
+
+            <article class="art-gallery__item">
+               <h3>Mr.Owl</h3>
+               <img src="https://github.com/user-attachments/assets/75fd671b-2ed9-4e7a-b91f-7983f16226e9" alt="Mr.Owl">
+            </article>
+
+            <article class="art-gallery__item">
+               <h3>The Heart</h3>
+               <img src="https://github.com/user-attachments/assets/5420882d-7a33-490d-a6f2-5bfa7218e680"
+                  alt="The Heart">
+            </article>
+
+            <article class="art-gallery__item">
+               <h3>Self-portrait</h3>
+               <img src="https://github.com/user-attachments/assets/906f01a4-3ff7-4446-b5d5-71a1bbd3edbb"
+                  alt="Self-portrait">
+            </article>
+         </div>
+      </section>
+
+      <!--==================== OTHER PROJECTS ====================-->
+      <section class="project section" id="project">
+         <div class="project__container container">
+            <h2 class="section__title-1">
+               Other <span>Projects.</span>
+            </h2>
+
+            <div class="project__carousel">
+               <!-- Carousel Navigation -->
+               <button class="carousel__btn carousel__btn--prev">
+                  <i class="ri-arrow-left-s-line"></i>
+               </button>
+
+               <button class="carousel__btn carousel__btn--next">
+                  <i class="ri-arrow-right-s-line"></i>
+               </button>
+
+               <!-- Carousel Indicators -->
+               <div class="carousel__indicators">
+                  <button class="carousel__indicator active" data-slide="0"></button>
+                  <button class="carousel__indicator" data-slide="1"></button>
+                  <button class="carousel__indicator" data-slide="2"></button>
+               </div>
+
+               <!-- Carousel Track -->
+               <div class="carousel__track">
+                  <!-- Project 1: Spring Boot Backend -->
+                  <article class="project__card carousel__slide active">
+                     <div class="project__image">
+                        <img src="assets/img/spingbackend.png"
+                           alt="Spring Boot Backend Database Design" class="project__img">
+                        <div class="project__overlay">
+                           <h3 class="project__title">Spring Boot Backend API</h3>
+                           <p class="project__subtitle">Secure JWT Authentication & RESTful APIs</p>
+                        </div>
+                     </div>
+
+                     <div class="project__data">
+                        <div class="project__description">
+                           <p>A robust Spring Boot backend application with RESTful APIs, JWT authentication, and
+                              modular architecture designed for scalability and maintainability.</p>
+
+                           <div class="project__highlights">
+                              <div class="highlight__item">
+                                 <h4>🔐 Security Features</h4>
+                                 <p>JWT authentication, Spring Security, role-based access control, password encryption
+                                    with BCrypt</p>
+                              </div>
+
+                              <div class="highlight__item">
+                                 <h4>🏗️ Architecture</h4>
+                                 <p>Clean modular structure with Controller → Service → Repository pattern, DTO mapping
+                                    with MapStruct</p>
+                              </div>
+                           </div>
+
+                           <div class="project__tech">
+                              <span class="tech__pill">Spring Boot</span>
+                              <span class="tech__pill">Java</span>
+                              <span class="tech__pill">JWT</span>
+                              <span class="tech__pill">MySQL</span>
+                              <span class="tech__pill">Docker</span>
+                           </div>
+                        </div>
+
+                        <div class="project__buttons">
+                           <a href="https://github.com/Mewasii/ACS" target="_blank" class="button button__small">
+                              <i class="ri-github-line"></i> View Code
+                           </a>
+
+                           <!-- Thêm nút docs vào đây -->
+                           <button class="button button__small button__ghost docs-btn" data-docs="springboot">
+                              <i class="ri-file-text-line"></i> Docs
+                           </button>
+                        </div>
+                     </div>
+                  </article>
+
+                  <!-- Project 2: UTE Football -->
+                  <article class="project__card carousel__slide">
+                     <div class="project__image">
+                        <img src="assets/img/ban2.jpg" alt="UTE Football Booking System"
+                           class="project__img">
+                        <div class="project__overlay">
+                           <h3 class="project__title">UTE Football</h3>
+                           <p class="project__subtitle">Football Pitch Booking & Management System</p>
+                        </div>
+                     </div>
+
+                     <div class="project__data">
+                        <div class="project__description">
+                           <p>A comprehensive football pitch booking system with user management, booking system, and
+                              admin dashboard. Currently live at app.myewsx.online</p>
+
+                           <div class="project__highlights">
+                              <div class="highlight__item">
+                                 <h4>🎯 Core Features</h4>
+                                 <p>Pitch booking system, user management, booking history, payment integration</p>
+                              </div>
+
+                              <div class="highlight__item">
+                                 <h4>🌐 Live Deployment</h4>
+                                 <p>Successfully deployed and accessible at app.myewsx.online with real users</p>
+                              </div>
+                           </div>
+
+                           <div class="project__tech">
+                              <span class="tech__pill">Spring Boot</span>
+                              <span class="tech__pill">Thymeleaf</span>
+                              <span class="tech__pill">MySQL</span>
+                              <span class="tech__pill">PostgreSQL</span>
+                              <span class="tech__pill">Bootstrap</span>
+                           </div>
+                        </div>
+
+                        <div class="project__buttons">
+                           <a href="https://github.com/Mewasii/UTE-Football" target="_blank"
+                              class="button button__small">
+                              <i class="ri-github-line"></i> View Code
+                           </a>
+                           <a href="https://app.myewsx.online" target="_blank"
+                              class="button button__small button__ghost">
+                              <i class="ri-external-link-line"></i> Live Demo
+                           </a>
+                        </div>
+                     </div>
+                  </article>
+
+                  <!-- Project 3: AI Crypto Agents -->
+                  <article class="project__card carousel__slide">
+                     <div class="project__image">
+                        <img src="assets/img/ccrypto.png" alt="AI Crypto Agents" class="project__img">
+                        <div class="project__overlay">
+                           <h3 class="project__title">AI Crypto Agents</h3>
+                           <p class="project__subtitle">Autogen-based Cryptocurrency Data Analysis</p>
+                        </div>
+                     </div>
+
+                     <div class="project__data">
+                        <div class="project__description">
+                           <p>AI agents system using Microsoft Autogen framework to analyze cryptocurrency data from CSV
+                              files, providing insights and automated trading strategies.</p>
+
+                           <div class="project__highlights">
+                              <div class="highlight__item">
+                                 <h4>🤖 AI Agents</h4>
+                                 <p>Multi-agent system with specialized roles for data analysis and strategy development
+                                 </p>
+                              </div>
+
+                              <div class="highlight__item">
+                                 <h4>📊 Data Processing</h4>
+                                 <p>Automated CSV data reading, cryptocurrency market analysis, pattern recognition</p>
+                              </div>
+                           </div>
+
+                           <div class="project__tech">
+                              <span class="tech__pill">Python</span>
+                              <span class="tech__pill">Autogen</span>
+                              <span class="tech__pill">Pandas</span>
+                              <span class="tech__pill">NumPy</span>
+                              <span class="tech__pill">Machine Learning</span>
+                           </div>
+                        </div>
+
+                        <div class="project__buttons">
+                           <a href="https://github.com/Mewasii/ATM" target="_blank" class="button button__small">
+                              <i class="ri-github-line"></i> View Code
+                           </a>
+                           <button class="button button__small button__ghost docs-btn" data-docs="ai-crypto">
+                              <i class="ri-file-text-line"></i> Docs
+                           </button>
+                        </div>
+                     </div>
+               </div>
+               </article>
+            </div>
+         </div>
+         </div>
+      </section>
+
+      <!--==================== RESUME ====================-->
+      <section class="resume section" id="resume">
+         <div class="resume__container container">
+            <h2 class="section__title-1">
+               <span>Resume.</span>
+            </h2>
+
+            <!-- Personal Description with Avatar -->
+            <div class="resume__description">
+               <div class="description__content">
+                  <div class="description__header">
+                     <div class="avatar__container">
+                        <img src="assets/img/avt.jpg" alt="Lương Tất Thuận" class="description__avatar">
+                        <div class="avatar__decoration"></div>
+                     </div>
+                     <div class="description__intro">
+                        <h3>Lương Tất Thuận</h3>
+                        <p class="description__tagline">Myewasii</p>
+                     </div>
+                  </div>
+
+                  <div class="description__text">
+                     <p>
+                        Through both my academic training and self-learning, I have developed a solid foundation in
+                        programming,
+                        Object-Oriented Programming (OOP), and software design patterns. Although my major focuses on
+                        hacking and system security, giving me strong knowledge in networking and cybersecurity, I have
+                        also spent
+                        my personal time to game arts game development — currently working solo on my own project,
+                        Orange Shooter.
+                     </p>
+                     <p>
+                        I can say that I have devoted quite a lot of time to
+                        full-stack web development because I enjoy designing a system from start to finish. The
+                        process of upgrading and optimizing systems always excites me while working.
+                     </p>
+                     <p>
+                        I am familiar with using source control tools and databases, creating CI/CD pipelines, and
+                        performing deployment and orchestration with Kubernetes, because I believe I should understand
+                        how every stage of a system works — not only to serve the user experience but also to support
+                        my team effectively.
+                     </p>
+                     <p>
+                        I believe that I have a strong ability to learn and adapt to new environments, as otherwise
+                        I wouldn't have been able to work across so many different fields such as hacking, networking,
+                        game development, and web development.
+                     </p>
+                  </div>
+               </div>
+
+               <div class="description__illustration">
+                  <div class="illustration__item">
+                     <i class="ri-shield-check-line"></i>
+                     <span>Security Focus</span>
+                  </div>
+                  <div class="illustration__item">
+                     <i class="ri-gamepad-line"></i>
+                     <span>Game Dev Passion</span>
+                  </div>
+                  <div class="illustration__item">
+                     <i class="ri-stack-line"></i>
+                     <span>Full-Stack Mindset</span>
+                  </div>
+                  <div class="illustration__item">
+                     <i class="ri-loop-left-line"></i>
+                     <span>CI/CD Experience</span>
+                  </div>
+                  <!-- GIF Container -->
+                  <div class="resume__gif-container">
+                     <img src="assets/img/giphy.gif" alt="Fun GIF" class="resume__gif">
+                  </div>
+               </div>
+            </div>
+
+         </div>
+
+         <div class="resume__content grid">
+            <!-- Technical Skills -->
+            <div class="resume__group">
+               <h3 class="resume__title">
+                  <i class="ri-code-s-slash-line"></i>
+                  Technical Skills
+               </h3>
+
+               <div class="resume__skills">
+                  <!-- Programming Concepts -->
+                  <div class="skill__category">
+                     <h4 class="skill__category-title">Programming Concepts</h4>
+                     <div class="skill__items">
+                        <span class="skill__item">Object-Oriented Programming (OOP)</span>
+                        <span class="skill__item">Design Patterns</span>
+                        <span class="skill__item">Algorithm Implementation</span>
+                        <span class="skill__item">Physics Problem Solving</span>
+                     </div>
+                  </div>
+
+                  <!-- Game Development -->
+                  <div class="skill__category">
+                     <h4 class="skill__category-title">Game Development</h4>
+                     <div class="skill__items">
+                        <span class="skill__item">C# Programming</span>
+                        <span class="skill__item">Unity Engine</span>
+                        <span class="skill__item">2D Topdown Platformers</span>
+                        <span class="skill__item">Animation Systems</span>
+                        <span class="skill__item">Gameplay Mechanics</span>
+                        <span class="skill__item">2D Art & Pixel Art</span>
+                     </div>
+                  </div>
+
+                  <!-- Web Development -->
+                  <div class="skill__category">
+                     <h4 class="skill__category-title">Web Development</h4>
+                     <div class="skill__items">
+                        <span class="skill__item">Spring Boot</span>
+                        <span class="skill__item">Spring Web MVC</span>
+                        <span class="skill__item">Spring Security</span>
+                        <span class="skill__item">Spring REST API</span>
+                        <span class="skill__item">CSS & HTML</span>
+                     </div>
+                  </div>
+
+                  <!-- DevOps & Tools -->
+                  <div class="skill__category">
+                     <h4 class="skill__category-title">DevOps & Tools</h4>
+                     <div class="skill__items">
+                        <span class="skill__item">Source Control (Git)</span>
+                        <span class="skill__item">CI/CD Pipelines</span>
+                        <span class="skill__item">Kubernetes</span>
+                        <span class="skill__item">Docker Deployment</span>
+                        <span class="skill__item">Database Management</span>
+                     </div>
+                  </div>
+
+                  <!-- Additional Skills -->
+                  <div class="skill__category">
+                     <h4 class="skill__category-title">Additional Skills</h4>
+                     <div class="skill__items">
+                        <span class="skill__item">Python (Beginner)</span>
+                        <span class="skill__item">CSV File Handling</span>
+                        <span class="skill__item">AI Agent Development</span>
+                        <span class="skill__item">Networking & Security</span>
+                        <span class="skill__item">Testing & Debugging</span>
+                     </div>
+                  </div>
+               </div>
+            </div>
+
+            <!-- Soft Skills -->
+            <div class="resume__group">
+               <h3 class="resume__title">
+                  <i class="ri-user-3-line"></i>
+                  Soft Skills
+               </h3>
+
+               <div class="soft-skills">
+                  <div class="soft-skill__item">
+                     <div class="soft-skill__icon">
+                        <i class="ri-search-eye-line"></i>
+                     </div>
+                     <div class="soft-skill__content">
+                        <h4>Analytical Thinking</h4>
+                        <p>Capable of analyzing game mechanics, identifying problems, and designing effective solutions
+                        </p>
+                     </div>
+                  </div>
+
+                  <div class="soft-skill__item">
+                     <div class="soft-skill__icon">
+                        <i class="ri-brush-line"></i>
+                     </div>
+                     <div class="soft-skill__content">
+                        <h4>Creative Implementation</h4>
+                        <p>Ability to create 2D pixel characters and animations for game projects</p>
+                     </div>
+                  </div>
+
+                  <div class="soft-skill__item">
+                     <div class="soft-skill__icon">
+                        <i class="ri-global-line"></i>
+                     </div>
+                     <div class="soft-skill__content">
+                        <h4>English Communication</h4>
+                        <p>Effective English communication (reading, writing, speaking) with broad knowledge of Western
+                           game industry and culture</p>
+                     </div>
+                  </div>
+
+                  <div class="soft-skill__item">
+                     <div class="soft-skill__icon">
+                        <i class="ri-lightbulb-flash-line"></i>
+                     </div>
+                     <div class="soft-skill__content">
+                        <h4>Fast Learning & Adaptation</h4>
+                        <p>Proven ability to work across diverse fields including security, networking, game
+                           development, and web development</p>
+                     </div>
+                  </div>
+
+                  <div class="soft-skill__item">
+                     <div class="soft-skill__icon">
+                        <i class="ri-team-line"></i>
+                     </div>
+                     <div class="soft-skill__content">
+                        <h4>Team Collaboration</h4>
+                        <p>Understanding of full system lifecycle to effectively support team members and projects</p>
+                     </div>
+                  </div>
+                  <!-- Thêm div spacer ở đây -->
+                  <div class="spacer" style="height: 3rem;"></div>
+               </div>
+               <div class="resume__gif-container">
+                  <img src="assets/img/flower.jpg">
+               </div>
+            </div>
+         </div>
+         </div>
+
+         </div>
+      </section>
+      <!--==================== CONTACT ====================-->
+      <section class="contact section" id="contact">
+         <div class="contact__background">
+            <img src="assets/img/contactbackground.jpg" alt="Contact Background" class="contact__bg-image">
+            <div class="contact__bg-overlay"></div>
+         </div>
+
+         <div class="contact__container container">
+            <div class="contact__content grid">
+               <!-- Contact Info -->
+               <div class="contact__info">
+                  <div class="contact__info-content">
+                     <h3 class="contact__title">Let's talk!</h3>
+                     <p class="contact__description">
+                        I'm always open to discussing game development,
+                        new opportunities, or just having a friendly chat
+                        about technology and creativity.
+                     </p>
+
+                     <div class="contact__details">
+                        <!-- Gmail -->
+                        <div class="contact__item">
+                           <div class="contact__icon">
+                              <i class="ri-mail-line"></i>
+                           </div>
+                           <div class="contact__data">
+                              <span class="contact__label">Email</span>
+                              <a href="mailto:luongtatthuan@gmail.com" class="contact__value">
+                                 luongtatthuan@gmail.com
+                              </a>
+                           </div>
+                        </div>
+
+                        <!-- Phone -->
+                        <div class="contact__item">
+                           <div class="contact__icon">
+                              <i class="ri-phone-line"></i>
+                           </div>
+                           <div class="contact__data">
+                              <span class="contact__label">Phone</span>
+                              <a href="tel:+840335909874" class="contact__value">
+                                 +84 033 590 9874
+                              </a>
+                           </div>
+                        </div>
+
+                        <!-- GitHub -->
+                        <div class="contact__item">
+                           <div class="contact__icon">
+                              <i class="ri-github-line"></i>
+                           </div>
+                           <div class="contact__data">
+                              <span class="contact__label">GitHub</span>
+                              <a href="https://github.com/Mewasii" target="_blank" class="contact__value">
+                                 github.com/Mewasii
+                              </a>
+                           </div>
+                        </div>
+                     </div>
+
+                     <div class="contact__social">
+                        <a href="https://github.com/Mewasii" target="_blank" class="contact__social-link">
+                           <i class="ri-github-fill"></i>
+                        </a>
+                        <a href="mailto:your.email@gmail.com" class="contact__social-link">
+                           <i class="ri-mail-fill"></i>
+                        </a>
+                        <a href="tel:+840335909874" class="contact__social-link">
+                           <i class="ri-phone-fill"></i>
+                        </a>
+                     </div>
+                  </div>
+               </div>
+
+               <!-- Contact Form -->
+               <div class="contact__form">
+                  <form action="" class="form" id="contact-form">
+                     <h3 class="contact__title">Get in Touch</h3>
+                     <div class="form__group">
+                        <input type="text" name="user_name" required placeholder="Your Name" class="form__input">
+                        <label for="" class="form__label"></label>
+                     </div>
+
+                     <div class="form__group">
+                        <input type="email" name="user_email" required placeholder="Your Email" class="form__input">
+                        <label for="" class="form__label"></label>
+                     </div>
+
+                     <div class="form__group">
+                        <textarea name="user_message" required placeholder="Your Message"
+                           class="form__textarea"></textarea>
+                        <label for="" class="form__label"></label>
+                     </div>
+
+                     <button type="submit" class="button form__button">
+                        <i class="ri-send-plane-line"></i>
+                        Send Message
+                     </button>
+                  </form>
+               </div>
+            </div>
+         </div>
+      </section>
+   </main>
+
+   <!--==================== FOOTER ====================-->
+   <footer class="footer">
+      <!-- Footer content will go here -->
+   </footer>
+   <!-- Documentation Modal -->
+   <div class="docs-modal" id="docs-modal">
+      <div class="docs-modal__content">
+         <div class="docs-modal__header">
+            <h3>Game Development Documentation</h3>
+            <button class="docs-modal__close" id="docs-close">
+               <i class="ri-close-line"></i>
+            </button>
+         </div>
+         <div class="docs-modal__body">
+            <h4>Orange Cat Shooter</h4>
+            <p class="docs-subtitle">Unity Game Design & Implementation</p>
+
+            <div class="docs-content">
+               <!-- Prefab System & Level Design -->
+               <section class="docs-section">
+                  <h5>Prefab System </h5>
+                  <ul>
+                     <li><strong>Prefab Implementation:</strong> Created modular prefabs for characters, enemies,
+                        butllet, and environmental objects</li>
+                     <li><strong>Asset Organization:</strong> Structured prefab hierarchy for maintainable game
+                        architecture</li>
+                  </ul>
+               </section>
+
+               <!-- 2D Top-Down Movement System -->
+               <section class="docs-section">
+                  <h5>2D Top-Down Movement System</h5>
+                  <ul>
+                     <li><strong>Character Controller:</strong> Developed smooth 2D top-down movement with acceleration
+                        and deceleration</li>
+                     <li><strong>Input Handling:</strong> Implemented responsive keyboard and mouse input systems</li>
+                     <li><strong>Collision Detection:</strong> Integrated 2D colliders and rigidbody physics for
+                        accurate movement</li>
+                     <li><strong>Animation States:</strong> Created state machine for idle, walk, run animations with
+                        smooth transitions</li>
+                  </ul>
+               </section>
+
+               <!-- Camera System -->
+               <section class="docs-section">
+                  <h5>Camera System</h5>
+                  <ul>
+                     <li><strong>Cinemachine Virtual Camera:</strong> Configured dynamic camera following with smooth
+                        damping </li>
+                  </ul>
+               </section>
+
+               <!-- Combat & Mechanics -->
+               <section class="docs-section">
+                  <h5>Combat & Mechanics</h5>
+                  <h6>Dodge Roll System</h6>
+                  <ul>
+                     <li><strong>Dash Ability:</strong> Implemented directional dashin </li>
+                     <li><strong>Invincibility Frames:</strong> Added temporary invulnerability during dodge animations
+                     </li>
+                     <li><strong>Animation Integration:</strong> Synchronized dodge animations with movement mechanics
+                     </li>
+                     <li><strong>Input Buffering:</strong> Created responsive input system for seamless dodge execution
+                     </li>
+                  </ul>
+
+                  <h6>2D Shooting System</h6>
+                  <ul>
+                     <li><strong>Mouse-Aimed Cannons:</strong> Developed precise mouse-based aiming and shooting
+                        mechanics</li>
+                     <li><strong>Projectile Physics:</strong> Implemented bullet trajectory, speed, and collision
+                        detection</li>
+                     <li><strong>Weapon Cooldown:</strong> Added firing rate limitations </li>
+                     <li><strong>Sprite Flipping:</strong> Automated character sprite orientation based on aiming
+                        direction</li>
+                  </ul>
+               </section>
+
+               <!-- AI & Enemy Systems -->
+               <section class="docs-section">
+                  <h5>AI & Enemy Systems</h5>
+                  <h6>Pathfinding Implementation</h6>
+                  <ul>
+                     <li><strong>A* Algorithm:</strong> Integrated A* pathfinding for intelligent enemy navigation</li>
+                     <li><strong>Navigation Meshes:</strong> Set up 2D navigation for complex level layouts</li>
+                     <li><strong>Obstacle Avoidance:</strong> Implemented dynamic obstacle detection and path
+                        recalculation</li>
+                  </ul>
+
+                  <h6>Enemy AI Behavior</h6>
+                  <ul>
+                     <li><strong>State Machines:</strong> Created AI states (Idle, Patrol, Chase, Attack) with smooth
+                        transitions</li>
+                     <li><strong>Movement Patterns:</strong> Programmed various enemy movement behaviors and patrol
+                        routes</li>
+                     <li><strong>Target Detection:</strong> Implemented player detection systems with vision cones and
+                        range checks</li>
+                  </ul>
+
+                  <h6>Combat AI</h6>
+                  <ul>
+                     <li><strong>AI Coordination:</strong> Implemented basic enemy group behaviors and formations</li>
+                  </ul>
+               </section>
+
+               <!-- Game Systems & UI -->
+               <section class="docs-section">
+                  <h5>Game Systems & UI</h5>
+                  <h6>Health Bar System</h6>
+                  <ul>
+                     <li><strong>Dynamic Health UI:</strong> Created responsive health bar that updates in real-time
+                     </li>
+                     <li><strong>Damage Feedback:</strong> Implemented visual and feedback for damage taken</li>
+                  </ul>
+               </section>
+
+               <!-- Technical Implementation Details -->
+               <section class="docs-section">
+                  <h5>Technical Implementation Details</h5>
+                  <h6>Animation & Visuals</h6>
+                  <ul>
+                     <li><strong>2D Sprite Animation:</strong> Created frame-by-frame animations for all character
+                        states</li>
+                     <li><strong>Animation Controllers:</strong> Built complex animator controllers with blend trees
+                     </li>
+                     <li><strong>Visual Effects:</strong> Implemented particle systems for explosions, trails, and
+                        abilities</li>
+                  </ul>
+
+                  <h6>Physics & Collisions</h6>
+                  <ul>
+                     <li><strong>2D Physics:</strong> Utilized Unity's 2D physics engine for realistic interactions</li>
+                     <li><strong>Collision Layers:</strong> Organized collision matrix for efficient object interactions
+                     </li>
+                     <li><strong>Trigger Systems:</strong> Created interactive triggers for gameplay events</li>
+                  </ul>
+
+               </section>
+            </div>
+         </div>
+      </div>
+   </div>
+   <!-- Spring Boot Backend Documentation Modal -->
+   <div class="docs-modal" id="docs-modal-springboot">
+      <div class="docs-modal__content">
+         <div class="docs-modal__header">
+            <h3>Spring Boot Backend Documentation</h3>
+            <button class="docs-modal__close" data-close="springboot">
+               <i class="ri-close-line"></i>
+            </button>
+         </div>
+         <div class="docs-modal__body">
+            <h4>Spring Boot Backend with Spring Security & JWT Authentication</h4>
+            <p class="docs-subtitle">A production-ready backend application with secure authentication and modular
+               architecture</p>
+
+            <div class="docs-content">
+               <!-- Project Overview -->
+               <section class="docs-section">
+                  <h5>Project Overview</h5>
+                  <p>A Spring Boot backend application with RESTful APIs, authentication, and modular architecture
+                     designed for scalability, maintainability, and ease of integration with frontend or mobile clients.
+                  </p>
+
+                  <h6>Key Objectives</h6>
+                  <ul>
+                     <li><strong>Authentication & Authorization:</strong> Secure user management with JWT and OAuth2
+                     </li>
+                     <li><strong>Database Integration:</strong> Spring Data JPA with relational databases
+                        (MySQL/SQLServer)</li>
+                     <li><strong>Modular Architecture:</strong> Controller → Service → Repository pattern</li>
+                     <li><strong>Testing Support:</strong> Comprehensive testing with JUnit and Mockito</li>
+                     <li><strong>Docker-Ready:</strong> Easy deployment across different environments</li>
+                  </ul>
+               </section>
+
+               <!-- Features -->
+               <section class="docs-section">
+                  <h5>🚀 Features</h5>
+                  <div class="features-grid">
+                     <div class="feature-item">
+                        <i class="ri-map-pin-line"></i>
+                        <span><strong>Object Mapping:</strong> MapStruct for clean DTO/entity conversions</span>
+                     </div>
+                     <div class="feature-item">
+                        <i class="ri-code-s-slash-line"></i>
+                        <span><strong>Lombok:</strong> Reduced boilerplate code</span>
+                     </div>
+                     <div class="feature-item">
+                        <i class="ri-key-line"></i>
+                        <span><strong>Password Encryption:</strong> BCrypt for secure password hashing</span>
+                     </div>
+                     <div class="feature-item">
+                        <i class="ri-shield-keyhole-line"></i>
+                        <span><strong>Spring Security:</strong> Role-based access control</span>
+                     </div>
+                     <div class="feature-item">
+                        <i class="ri-scale-line"></i>
+                        <span><strong>Fine-grained Authorization:</strong> Endpoint-level permissions</span>
+                     </div>
+                     <div class="feature-item">
+                        <i class="ri-checkbox-multiple-line"></i>
+                        <span><strong>Validation:</strong> Hibernate Validator + custom annotations</span>
+                     </div>
+                     <div class="feature-item">
+                        <i class="ri-refresh-line"></i>
+                        <span><strong>Token Management:</strong> Logout & Refresh Token mechanism</span>
+                     </div>
+                     <div class="feature-item">
+                        <i class="ri-error-warning-line"></i>
+                        <span><strong>Exception Handling:</strong> Global error handling with unique error codes</span>
+                     </div>
+                  </div>
+               </section>
+
+               <!-- Project Structure -->
+               <section class="docs-section">
+                  <h5>📁 Project Structure</h5>
+                  <div class="code-structure">
+                     <pre><code>src/main/java/
+├───config/          # Application & security configurations
+├───controller/      # REST controllers (API endpoints)
+├───dto/            # Data Transfer Objects
+│   ├───request/    # Incoming request payloads
+│   └───response/   # Outgoing response payloads
+├───entity/         # JPA entities (database models)
+├───enums/          # Enum definitions
+├───exception/      # Custom exceptions & error handling
+├───mapper/         # MapStruct mappers
+├───repository/     # Spring Data JPA repositories
+└───service/        # Business logic layer
+    └───impl/       # Service implementations</code></pre>
+                  </div>
+               </section>
+
+               <!-- Database Design -->
+               <section class="docs-section">
+                  <h5>🗄️ Database Design</h5>
+                  <div class="database-design">
+                     <img src="https://github.com/user-attachments/assets/8284a45e-b5d3-4e52-9878-79c9d7e0b350"
+                        alt="Database Schema" class="docs-image" onclick="openImageModal(this.src)">
+                     <p class="image-caption">Complete database schema showing entity relationships and constraints</p>
+                  </div>
+
+                  <h6>Key Entities</h6>
+                  <ul>
+                     <li><strong>User:</strong> Core user entity with authentication details</li>
+                     <li><strong>Role:</strong> Role-based access control definitions</li>
+                     <li><strong>Permission:</strong> Fine-grained access permissions</li>
+                     <li><strong>Token:</strong> JWT token management for authentication</li>
+                  </ul>
+               </section>
+
+               <!-- Mapper Layer -->
+               <section class="docs-section">
+                  <h5>🔄 Mapper Layer (MapStruct)</h5>
+                  <p>The Mapper layer plays a crucial role in converting data between API layer (DTOs) and domain layer
+                     (Entities).</p>
+
+                  <div class="mapper-flow">
+                     <img src="https://github.com/user-attachments/assets/b735c240-e405-4768-85f8-5a26298c46f8"
+                        alt="Mapper Layer Flow" class="docs-image" onclick="openImageModal(this.src)">
+                     <p class="image-caption">Data flow through the mapper layer</p>
+                  </div>
+
+                  <h6>Benefits</h6>
+                  <ul>
+                     <li><strong>Separation of Concerns:</strong> Clean separation between internal models and external
+                        API contracts</li>
+                     <li><strong>Security:</strong> Sensitive fields (password hashes) remain hidden from clients</li>
+                     <li><strong>Efficiency:</strong> Reduced boilerplate through automatic DTO ↔ Entity mapping</li>
+                     <li><strong>Maintainability:</strong> Consistent and maintainable code structure</li>
+                  </ul>
+
+                  <h6>Data Flow</h6>
+                  <div class="flow-diagram">
+                     <div class="flow-step">
+                        <div class="flow-number">1</div>
+                        <div class="flow-content">
+                           <strong>Incoming Request</strong><br>
+                           Controller receives RequestDTO
+                        </div>
+                     </div>
+                     <div class="flow-arrow">→</div>
+                     <div class="flow-step">
+                        <div class="flow-number">2</div>
+                        <div class="flow-content">
+                           <strong>Mapping</strong><br>
+                           MapStruct converts RequestDTO → Entity
+                        </div>
+                     </div>
+                     <div class="flow-arrow">→</div>
+                     <div class="flow-step">
+                        <div class="flow-number">3</div>
+                        <div class="flow-content">
+                           <strong>Business Logic</strong><br>
+                           Service processes Entity + JWT data
+                        </div>
+                     </div>
+                     <div class="flow-arrow">→</div>
+                     <div class="flow-step">
+                        <div class="flow-number">4</div>
+                        <div class="flow-content">
+                           <strong>Outgoing Response</strong><br>
+                           MapStruct converts Entity → ResponseDTO
+                        </div>
+                     </div>
+                  </div>
+               </section>
+
+               <!-- JWT Authentication -->
+               <section class="docs-section">
+                  <h5>🔐 JWT Authentication & Security</h5>
+                  <p>Secure authentication system using Spring Security with JWT (JSON Web Token) for stateless
+                     authentication.</p>
+
+                  <div class="jwt-flow">
+                     <img src="https://github.com/user-attachments/assets/4f158b6a-2736-479b-9ed7-117d862e1323"
+                        alt="JWT Authentication Flow" class="docs-image" onclick="openImageModal(this.src)">
+                     <p class="image-caption">JWT authentication flow diagram</p>
+                  </div>
+
+                  <h6>Authentication Flow</h6>
+                  <ol>
+                     <li><strong>Login:</strong> User provides username and password</li>
+                     <li><strong>Validation:</strong> Server validates credentials against stored data</li>
+                     <li><strong>Token Generation:</strong> JWT token generated upon successful authentication</li>
+                     <li><strong>Client Storage:</strong> Token stored client-side (localStorage/cookies)</li>
+                     <li><strong>API Requests:</strong> Token included in Authorization header</li>
+                     <li><strong>Token Validation:</strong> Server validates token for protected resources</li>
+                  </ol>
+
+                  <h6>JWT Benefits</h6>
+                  <ul>
+                     <li><strong>Stateless:</strong> No server-side sessions required</li>
+                     <li><strong>Lightweight:</strong> Efficient for distributed systems</li>
+                     <li><strong>Expiration Support:</strong> Built-in token expiration</li>
+                     <li><strong>Claims-based:</strong> Flexible user information encoding</li>
+                  </ul>
+
+                  <h6>Security Configuration</h6>
+                  <ul>
+                     <li><strong>SecurityConfig.java:</strong> Defines endpoint security requirements</li>
+                     <li><strong>JWT Filters:</strong> Intercept and validate incoming requests</li>
+                     <li><strong>Role-based Access:</strong> Fine-grained permission control</li>
+                     <li><strong>AuthenticationServiceImpl.java:</strong> Centralized authentication logic</li>
+                  </ul>
+               </section>
+
+               <!-- API Endpoints -->
+               <section class="docs-section">
+                  <h5>🌐 API Endpoints</h5>
+
+                  <h6>Authentication Endpoints</h6>
+                  <div class="endpoint-list">
+                     <div class="endpoint-item">
+                        <span class="endpoint-method post">POST</span>
+                        <span class="endpoint-path">/api/auth/login</span>
+                        <span class="endpoint-desc">User login with credentials</span>
+                     </div>
+                     <div class="endpoint-item">
+                        <span class="endpoint-method post">POST</span>
+                        <span class="endpoint-path">/api/auth/register</span>
+                        <span class="endpoint-desc">Register new user account</span>
+                     </div>
+                     <div class="endpoint-item">
+                        <span class="endpoint-method post">POST</span>
+                        <span class="endpoint-path">/api/auth/refresh</span>
+                        <span class="endpoint-desc">Refresh JWT token</span>
+                     </div>
+                     <div class="endpoint-item">
+                        <span class="endpoint-method post">POST</span>
+                        <span class="endpoint-path">/api/auth/logout</span>
+                        <span class="endpoint-desc">Invalidate current token</span>
+                     </div>
+                  </div>
+
+                  <h6>User Management Endpoints</h6>
+                  <div class="endpoint-list">
+                     <div class="endpoint-item">
+                        <span class="endpoint-method get">GET</span>
+                        <span class="endpoint-path">/api/users/profile</span>
+                        <span class="endpoint-desc">Get current user profile</span>
+                     </div>
+                     <div class="endpoint-item">
+                        <span class="endpoint-method put">PUT</span>
+                        <span class="endpoint-path">/api/users/profile</span>
+                        <span class="endpoint-desc">Update user profile</span>
+                     </div>
+                  </div>
+               </section>
+
+               <!-- Deployment -->
+               <section class="docs-section">
+                  <h5>🚀 Deployment & Setup</h5>
+
+                  <h6>Prerequisites</h6>
+                  <ul>
+                     <li>Java 17 or higher</li>
+                     <li>MySQL 8.0+ or SQL Server</li>
+                     <li>Maven 3.6+</li>
+                     <li>Docker (optional)</li>
+                  </ul>
+
+                  <h6>Quick Start</h6>
+                  <div class="code-block">
+                     <pre><code># Clone repository
+git clone https://github.com/Mewasii/ACS.git
+
+# Configure database in application.properties
+spring.datasource.url=jdbc:mysql://localhost:3306/your_database
+spring.datasource.username=your_username
+spring.datasource.password=your_password
+
+# Build and run
+mvn clean install
+mvn spring-boot:run</code></pre>
+                  </div>
+
+                  <h6>Docker Deployment</h6>
+                  <div class="code-block">
+                     <pre><code># Build Docker image
+docker build -t spring-boot-backend .
+
+# Run with Docker Compose
+docker-compose up -d</code></pre>
+                  </div>
+               </section>
+
+               <!-- Testing -->
+               <section class="docs-section">
+                  <h5>🧪 Testing</h5>
+                  <p>Comprehensive test suite ensuring application reliability and security.</p>
+
+                  <h6>Test Structure</h6>
+                  <ul>
+                     <li><strong>Unit Tests:</strong> Service layer testing with Mockito</li>
+                     <li><strong>Integration Tests:</strong> API endpoint testing</li>
+                     <li><strong>Security Tests:</strong> Authentication and authorization testing</li>
+                     <li><strong>Repository Tests:</strong> Database interaction testing</li>
+                  </ul>
+
+                  <h6>Running Tests</h6>
+                  <div class="code-block">
+                     <pre><code># Run all tests
+mvn test
+
+# Run specific test class
+mvn test -Dtest=AuthenticationServiceTest
+
+# Run with coverage report
+mvn jacoco:report</code></pre>
+                  </div>
+               </section>
+            </div>
+         </div>
+      </div>
+   </div>
+   <!-- AI Crypto Agents Documentation Modal -->
+   <div class="docs-modal" id="docs-modal-ai-crypto">
+      <div class="docs-modal__content">
+         <div class="docs-modal__header">
+            <h3>AI Crypto Agents Documentation</h3>
+            <button class="docs-modal__close" data-close="ai-crypto">
+               <i class="ri-close-line"></i>
+            </button>
+         </div>
+         <div class="docs-modal__body">
+            <h4>AI Crypto Trading Agents System</h4>
+            <p class="docs-subtitle">Autogen-based Cryptocurrency Data Analysis & Automated Trading Platform</p>
+
+            <div class="docs-content">
+               <!-- Project Overview -->
+               <section class="docs-section">
+                  <h5>📊 Project Overview</h5>
+                  <p>A comprehensive AI-powered cryptocurrency trading system using Microsoft Autogen framework to
+                     analyze market data, generate trading strategies, and execute automated trades with real-time data
+                     processing.</p>
+
+                  <h6>Core Capabilities</h6>
+                  <ul>
+                     <li><strong>Multi-Agent System:</strong> Specialized AI agents for different trading tasks</li>
+                     <li><strong>Real-time Data:</strong> Live market data from Binance API</li>
+                     <li><strong>Technical Analysis:</strong> Advanced indicator calculations and chart analysis</li>
+                     <li><strong>Backtesting:</strong> Historical strategy validation</li>
+                     <li><strong>Automated Execution:</strong> Strategy-based trade execution</li>
+                  </ul>
+               </section>
+
+               <!-- Project Structure -->
+               <section class="docs-section">
+                  <h5>📁 Project Structure</h5>
+                  <div class="file-tree">
+                     <div class="tree-item folder">
+                        <i class="ri-folder-2-fill"></i>
+                        <span>ATM/</span>
+                     </div>
+
+                     <div class="tree-item file">
+                        <i class="ri-file-text-line"></i>
+                        <span>main.py (8882 bytes) - Main application entry point</span>
+                     </div>
+                     <div class="tree-item file">
+                        <i class="ri-file-text-line"></i>
+                        <span>streamlit_app.py (5126 bytes) - Web interface</span>
+                     </div>
+                     <div class="tree-item file">
+                        <i class="ri-file-text-line"></i>
+                        <span>test.py (3643 bytes) - Testing suite</span>
+                     </div>
+                     <div class="tree-item file">
+                        <i class="ri-file-text-line"></i>
+                        <span>requirements.txt - Python dependencies</span>
+                     </div>
+
+                     <div class="tree-item folder">
+                        <i class="ri-folder-2-fill"></i>
+                        <span>agents/ - AI Agent System</span>
+                     </div>
+                     <div class="tree-item file indent">
+                        <i class="ri-file-text-line"></i>
+                        <span>data_calculation_agent.py (9521 bytes) - Data processing agent</span>
+                     </div>
+                     <div class="tree-item file indent">
+                        <i class="ri-file-text-line"></i>
+                        <span>historical_data_agent.py (10654 bytes) - Historical data management</span>
+                     </div>
+                     <div class="tree-item file indent">
+                        <i class="ri-file-text-line"></i>
+                        <span>indicator_agent.py (5856 bytes) - Technical indicator calculations</span>
+                     </div>
+                     <div class="tree-item file indent">
+                        <i class="ri-file-text-line"></i>
+                        <span>strategy_agent.py (6160 bytes) - Trading strategy generation</span>
+                     </div>
+                     <div class="tree-item file indent">
+                        <i class="ri-file-text-line"></i>
+                        <span>backtest_agent.py (5790 bytes) - Strategy backtesting</span>
+                     </div>
+                     <div class="tree-item file indent">
+                        <i class="ri-file-text-line"></i>
+                        <span>chart_agent.py (12490 bytes) - Chart analysis and visualization</span>
+                     </div>
+                     <div class="tree-item file indent">
+                        <i class="ri-file-text-line"></i>
+                        <span>binance_agent.py (3251 bytes) - Binance API integration</span>
+                     </div>
+                     <div class="tree-item file indent">
+                        <i class="ri-file-text-line"></i>
+                        <span>websocket_agent.py (2718 bytes) - Real-time data streaming</span>
+                     </div>
+
+                     <div class="tree-item folder">
+                        <i class="ri-folder-2-fill"></i>
+                        <span>data/ - Data Management</span>
+                     </div>
+                     <div class="tree-item folder indent">
+                        <i class="ri-folder-2-fill"></i>
+                        <span>raw/ - Raw market data</span>
+                     </div>
+                     <div class="tree-item file indent-2">
+                        <i class="ri-database-2-line"></i>
+                        <span>BTCUSDT_1h.csv - Hourly Bitcoin data</span>
+                     </div>
+                     <div class="tree-item file indent-2">
+                        <i class="ri-database-2-line"></i>
+                        <span>BTCUSDT_1m.csv - Minute Bitcoin data</span>
+                     </div>
+                     <div class="tree-item folder indent">
+                        <i class="ri-folder-2-fill"></i>
+                        <span>processed/ - Processed data</span>
+                     </div>
+                     <div class="tree-item folder indent-2">
+                        <i class="ri-folder-2-fill"></i>
+                        <span>heikinashi/ - Heikin-Ashi processed data</span>
+                     </div>
+                     <div class="tree-item folder indent-2">
+                        <i class="ri-folder-2-fill"></i>
+                        <span>indicator/ - Technical indicator data</span>
+                     </div>
+                     <div class="tree-item folder indent-2">
+                        <i class="ri-folder-2-fill"></i>
+                        <span>strategy/ - Strategy output data</span>
+                     </div>
+
+                     <div class="tree-item folder">
+                        <i class="ri-folder-2-fill"></i>
+                        <span>strategies/ - Trading Strategies</span>
+                     </div>
+                     <div class="tree-item file indent">
+                        <i class="ri-file-text-line"></i>
+                        <span>base_strategy.py - Abstract strategy class</span>
+                     </div>
+                     <div class="tree-item file indent">
+                        <i class="ri-file-text-line"></i>
+                        <span>ema_crossover.py - EMA crossover strategy</span>
+                     </div>
+                     <div class="tree-item file indent">
+                        <i class="ri-file-text-line"></i>
+                        <span>strategy_registry.py - Strategy management</span>
+                     </div>
+
+                     <div class="tree-item folder">
+                        <i class="ri-folder-2-fill"></i>
+                        <span>utils/ - Utility Functions</span>
+                     </div>
+                     <div class="tree-item file indent">
+                        <i class="ri-file-text-line"></i>
+                        <span>config.py - Configuration management</span>
+                     </div>
+                     <div class="tree-item file indent">
+                        <i class="ri-file-text-line"></i>
+                        <span>data_processor.py - Data processing utilities</span>
+                     </div>
+                  </div>
+               </section>
+
+               <!-- AI Agents Architecture -->
+               <section class="docs-section">
+                  <h5>🤖 AI Agents Architecture</h5>
+
+                  <h6>Agent System Overview</h6>
+                  <div class="agents-grid">
+                     <div class="agent-card">
+                        <div class="agent-icon">
+                           <i class="ri-calculator-line"></i>
+                        </div>
+                        <h4>Data Calculation Agent</h4>
+                        <p>Handles complex data processing, indicator calculations, and mathematical operations for
+                           trading analysis.</p>
+                        <div class="agent-stats">
+                           <span>File: 9521 bytes</span>
+                           <span>Complexity: High</span>
+                        </div>
+                     </div>
+
+                     <div class="agent-card">
+                        <div class="agent-icon">
+                           <i class="ri-history-line"></i>
+                        </div>
+                        <h4>Historical Data Agent</h4>
+                        <p>Manages historical price data, data retrieval, and temporal analysis for backtesting and
+                           pattern recognition.</p>
+                        <div class="agent-stats">
+                           <span>File: 10654 bytes</span>
+                           <span>Complexity: High</span>
+                        </div>
+                     </div>
+
+                     <div class="agent-card">
+                        <div class="agent-icon">
+                           <i class="ri-line-chart-line"></i>
+                        </div>
+                        <h4>Indicator Agent</h4>
+                        <p>Calculates technical indicators (RSI, MACD, Bollinger Bands) and generates trading signals.
+                        </p>
+                        <div class="agent-stats">
+                           <span>File: 5856 bytes</span>
+                           <span>Complexity: Medium</span>
+                        </div>
+                     </div>
+
+                     <div class="agent-card">
+                        <div class="agent-icon">
+                           <i class="ri-strategy-line"></i>
+                        </div>
+                        <h4>Strategy Agent</h4>
+                        <p>Generates and manages trading strategies, position sizing, and risk management rules.</p>
+                        <div class="agent-stats">
+                           <span>File: 6160 bytes</span>
+                           <span>Complexity: High</span>
+                        </div>
+                     </div>
+
+                     <div class="agent-card">
+                        <div class="agent-icon">
+                           <i class="ri-test-tube-line"></i>
+                        </div>
+                        <h4>Backtest Agent</h4>
+                        <p>Performs historical strategy testing, performance metrics calculation, and optimization.</p>
+                        <div class="agent-stats">
+                           <span>File: 5790 bytes</span>
+                           <span>Complexity: Medium</span>
+                        </div>
+                     </div>
+
+                     <div class="agent-card">
+                        <div class="agent-icon">
+                           <i class="ri-bar-chart-box-line"></i>
+                        </div>
+                        <h4>Chart Agent</h4>
+                        <p>Handles chart analysis, pattern recognition, and visualization of trading data.</p>
+                        <div class="agent-stats">
+                           <span>File: 12490 bytes</span>
+                           <span>Complexity: High</span>
+                        </div>
+                     </div>
+                  </div>
+               </section>
+
+               <!-- Data Pipeline -->
+               <section class="docs-section">
+                  <h5>📈 Data Pipeline & Processing</h5>
+
+                  <h6>Data Flow Architecture</h6>
+                  <div class="pipeline-flow">
+                     <div class="pipeline-step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                           <strong>Data Collection</strong>
+                           <p>Real-time data from Binance API via WebSocket and REST APIs</p>
+                        </div>
+                     </div>
+                     <div class="pipeline-arrow">→</div>
+                     <div class="pipeline-step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                           <strong>Raw Storage</strong>
+                           <p>Store raw market data in CSV format (1m, 1h intervals)</p>
+                        </div>
+                     </div>
+                     <div class="pipeline-arrow">→</div>
+                     <div class="pipeline-step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                           <strong>Data Processing</strong>
+                           <p>Calculate indicators, Heikin-Ashi, and technical analysis</p>
+                        </div>
+                     </div>
+                     <div class="pipeline-arrow">→</div>
+                     <div class="pipeline-step">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                           <strong>Strategy Application</strong>
+                           <p>Apply trading strategies to processed data</p>
+                        </div>
+                     </div>
+                     <div class="pipeline-arrow">→</div>
+                     <div class="pipeline-step">
+                        <div class="step-number">5</div>
+                        <div class="step-content">
+                           <strong>Decision Making</strong>
+                           <p>AI agents analyze data and generate trading signals</p>
+                        </div>
+                     </div>
+                  </div>
+
+                  <h6>Data Structure</h6>
+                  <div class="data-structure">
+                     <div class="data-tier">
+                        <h4>Raw Data Tier</h4>
+                        <ul>
+                           <li><strong>BTCUSDT_1m.csv:</strong> 148,497 rows of minute data</li>
+                           <li><strong>BTCUSDT_1h.csv:</strong> 57,028 rows of hourly data</li>
+                           <li>Includes OHLCV data (Open, High, Low, Close, Volume)</li>
+                        </ul>
+                     </div>
+
+                     <div class="data-tier">
+                        <h4>Processed Data Tier</h4>
+                        <ul>
+                           <li><strong>Heikin-Ashi:</strong> Smoothed price representation</li>
+                           <li><strong>Indicators:</strong> RSI, MACD, Bollinger Bands, etc.</li>
+                           <li><strong>Strategy Signals:</strong> Buy/Sell signals and positions</li>
+                        </ul>
+                     </div>
+                  </div>
+               </section>
+
+               <!-- Trading Strategies -->
+               <section class="docs-section">
+                  <h5>💡 Trading Strategies</h5>
+
+                  <h6>Current Implementations</h6>
+                  <div class="strategy-list">
+                     <div class="strategy-item">
+                        <h4>EMA Crossover Strategy</h4>
+                        <p><strong>File:</strong> ema_crossover.py (1207 bytes)</p>
+                        <p><strong>Logic:</strong> Uses Exponential Moving Average crossovers to generate buy/sell
+                           signals when short-term EMA crosses long-term EMA.</p>
+                        <div class="strategy-params">
+                           <span class="param">Fast EMA: 12</span>
+                           <span class="param">Slow EMA: 26</span>
+                           <span class="param">Signal EMA: 9</span>
+                        </div>
+                     </div>
+                  </div>
+
+                  <h6>Strategy Framework</h6>
+                  <ul>
+                     <li><strong>Base Strategy Class:</strong> Abstract class defining strategy interface</li>
+                     <li><strong>Strategy Registry:</strong> Centralized management of all strategies</li>
+                     <li><strong>Modular Design:</strong> Easy to add new strategies</li>
+                     <li><strong>Parameter Optimization:</strong> Support for strategy optimization</li>
+                  </ul>
+               </section>
+
+               <!-- Technical Implementation -->
+               <section class="docs-section">
+                  <h5>⚙️ Technical Implementation</h5>
+
+                  <h6>Core Technologies</h6>
+                  <div class="tech-stack">
+                     <div class="tech-category">
+                        <h4>AI Framework</h4>
+                        <div class="tech-items">
+                           <span class="tech-item">Microsoft Autogen</span>
+                           <span class="tech-item">Multi-Agent Systems</span>
+                        </div>
+                     </div>
+
+                     <div class="tech-category">
+                        <h4>Data Processing</h4>
+                        <div class="tech-items">
+                           <span class="tech-item">Pandas</span>
+                           <span class="tech-item">NumPy</span>
+                           <span class="tech-item">TA-Lib</span>
+                        </div>
+                     </div>
+
+                     <div class="tech-category">
+                        <h4>API Integration</h4>
+                        <div class="tech-items">
+                           <span class="tech-item">Binance API</span>
+                           <span class="tech-item">WebSocket</span>
+                           <span class="tech-item">REST API</span>
+                        </div>
+                     </div>
+
+                     <div class="tech-category">
+                        <h4>Visualization</h4>
+                        <div class="tech-items">
+                           <span class="tech-item">Streamlit</span>
+                           <span class="tech-item">Matplotlib</span>
+                           <span class="tech-item">Plotly</span>
+                        </div>
+                     </div>
+                  </div>
+
+                  <h6>Key Features</h6>
+                  <ul>
+                     <li><strong>Real-time Processing:</strong> WebSocket integration for live data</li>
+                     <li><strong>Modular Architecture:</strong> Separated concerns with specialized agents</li>
+                     <li><strong>Extensible Design:</strong> Easy to add new indicators and strategies</li>
+                     <li><strong>Backtesting Engine:</strong> Comprehensive historical testing</li>
+                     <li><strong>Risk Management:</strong> Built-in position sizing and risk controls</li>
+                  </ul>
+               </section>
+
+               <!-- Usage & Deployment -->
+               <section class="docs-section">
+                  <h5>🚀 Usage & Deployment</h5>
+
+                  <h6>Quick Start</h6>
+                  <div class="code-block">
+                     <pre><code># Clone the repository
+git clone https://github.com/Mewasii/ATM.git
+cd ATM
+
+# Set up virtual environment
+python -m venv venv
+venv\Scripts\activate  # Windows
+source venv/bin/activate  # Linux/Mac
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Run the main application
+python main.py
+
+# Or run the Streamlit web interface
+streamlit run streamlit_app.py</code></pre>
+                  </div>
+
+                  <h6>Configuration</h6>
+                  <div class="code-block">
+                     <pre><code># .env file configuration
+BINANCE_API_KEY=your_api_key
+BINANCE_SECRET_KEY=your_secret_key
+DATA_PATH=./data
+LOG_LEVEL=INFO
+
+# Trading parameters
+INITIAL_BALANCE=10000
+RISK_PER_TRADE=0.02  # 2% risk per trade
+MAX_POSITION_SIZE=0.1  # 10% of portfolio</code></pre>
+                  </div>
+
+                  <h6>Available Commands</h6>
+                  <ul>
+                     <li><code>python main.py</code> - Start main trading application</li>
+                     <li><code>streamlit run streamlit_app.py</code> - Launch web interface</li>
+                     <li><code>python test.py</code> - Run test suite</li>
+                     <li><code>python checklib.py</code> - Check library dependencies</li>
+                  </ul>
+               </section>
+
+               <!-- Performance Metrics -->
+               <section class="docs-section">
+                  <h5>📊 Performance & Metrics</h5>
+
+                  <h6>Backtesting Results</h6>
+                  <ul>
+                     <li><strong>Total Return:</strong> Strategy performance over test period</li>
+                     <li><strong>Sharpe Ratio:</strong> Risk-adjusted returns</li>
+                     <li><strong>Max Drawdown:</strong> Maximum peak-to-trough decline</li>
+                     <li><strong>Win Rate:</strong> Percentage of profitable trades</li>
+                     <li><strong>Profit Factor:</strong> Gross profit vs gross loss</li>
+                  </ul>
+
+                  <h6>Real-time Monitoring</h6>
+                  <ul>
+                     <li><strong>Live P&L:</strong> Real-time profit and loss tracking</li>
+                     <li><strong>Position Management:</strong> Active trade monitoring</li>
+                     <li><strong>Risk Exposure:</strong> Current portfolio risk assessment</li>
+                     <li><strong>Signal Quality:</strong> Strategy signal performance</li>
+                  </ul>
+               </section>
+            </div>
+         </div>
+      </div>
+   </div>
+
+   <!--=============== MAIN JS ===============-->
+   <script src="assets/js/main.js"></script>
+</body>
+
 </html>
